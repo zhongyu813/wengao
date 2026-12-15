@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文稿集合 · 文档中心</title>
+<meta name="description" content="文稿集合（wengao）—— 一个开放、协作、持续积累的中文文稿资料库">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">文</div>
+      <div class="brand-text">
+        <div class="brand-title">文稿集合</div>
+        <div class="brand-sub">wengao docs</div>
+      </div>
+    </div>
+    <a class="repo-link" href="https://github.com/zhongyu813/wengao" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+      <span>GitHub 仓库</span>
+      <span class="repo-arrow">↗</span>
+    </a>
+    <nav class="nav">
+      <div class="nav-group">
+        <div class="nav-group-title">开始</div>
+        
+        <button class="nav-item" data-page="index">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span>
+          <span>项目概览</span>
+        </button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">文档</div>
+        
+        <button class="nav-item" data-page="guide">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4zM20 4h-3a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h3z"/></svg></span>
+          <span>使用指南</span>
+        </button>
+        <button class="nav-item" data-page="writing">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10-10-4-4L4 16zM14 6l4 4"/></svg></span>
+          <span>文稿规范</span>
+        </button>
+        <button class="nav-item" data-page="faq">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-.9.7-1.5 1.3-1.5 2.5M12 17h.01"/></svg></span>
+          <span>常见问题</span>
+        </button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">内容</div>
+        
+        <button class="nav-item" data-page="manuscripts">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span>
+          <span>文稿索引</span>
+        </button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">参与</div>
+        
+        <button class="nav-item" data-page="contributing">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8.5 6h4a5 5 0 0 1 5 5"/></svg></span>
+          <span>贡献指南</span>
+        </button>
+        <button class="nav-item" data-page="changelog">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <span>更新日志</span>
+        </button>
+        <button class="nav-item" data-page="conduct">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg></span>
+          <span>行为准则</span>
+        </button>
+        <button class="nav-item" data-page="security">
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 4 8 8 9 4-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span>安全策略</span>
+        </button>
+      </div></nav>
+    <div class="sidebar-footer">MIT License · 开放协作</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="breadcrumb"><span>文稿集合</span><span class="sep">/</span><span id="crumb">项目概览</span></div>
+      <div class="topbar-spacer"></div>
+      <a class="top-gh" href="https://github.com/zhongyu813/wengao" target="_blank" rel="noopener">GitHub ↗</a>
+    </header>
+    <div class="content-wrap">
+      <article class="content" id="content"></article>
+      <footer class="footer">
+        <p>文稿集合 · 让每一份文稿都有归宿，让每一段思考都可被看见。</p>
+      </footer>
+    </div>
+  </main>
+</div>
+<div class="overlay" id="overlay"></div>
+<script>
+const PAGES = [{"id":"index","title":"项目概览","icon":"home"},{"id":"guide","title":"使用指南","icon":"book"},{"id":"writing","title":"文稿规范","icon":"edit"},{"id":"faq","title":"常见问题","icon":"help"},{"id":"manuscripts","title":"文稿索引","icon":"list"},{"id":"contributing","title":"贡献指南","icon":"git"},{"id":"changelog","title":"更新日志","icon":"clock"},{"id":"conduct","title":"行为准则","icon":"heart"},{"id":"security","title":"安全策略","icon":"shield"}];
+const CONTENT = {"index":"<h1 id=\"文稿集合-wengao\">文稿集合（wengao）</h1>\n<blockquote>一个开放、协作、持续积累的中文文稿资料库。</blockquote>\n<p><a href=\"https://img.shields.io/badge/License-MIT-yellow.svg\">![License: MIT</a>](https://opensource.org/licenses/MIT) <a href=\"https://img.shields.io/badge/status-active-brightgreen.svg\">![Repo Status</a>](https://github.com/zhongyu813/wengao) <a href=\"https://img.shields.io/badge/PRs-welcome-brightgreen.svg\">![PRs Welcome</a>](CONTRIBUTING.md)</p>\n<hr>\n<h2 id=\"目录\">目录</h2>\n<ul>\n<li><a href=\"#项目简介\">项目简介</a></li>\n<li><a href=\"#项目目标\">项目目标</a></li>\n<li><a href=\"#内容结构\">内容结构</a></li>\n<li><a href=\"#快速开始\">快速开始</a></li>\n<li><a href=\"#文稿规范\">文稿规范</a></li>\n<li><a href=\"#如何贡献\">如何贡献</a></li>\n<li><a href=\"#版本与更新\">版本与更新</a></li>\n<li><a href=\"#行为准则\">行为准则</a></li>\n<li><a href=\"#安全策略\">安全策略</a></li>\n<li><a href=\"#许可证\">许可证</a></li>\n<li><a href=\"#维护者\">维护者</a></li>\n<li><a href=\"#致谢\">致谢</a></li>\n</ul>\n<hr>\n<h2 id=\"项目简介\">项目简介</h2>\n<p><strong>文稿集合</strong> 是一个以 Markdown 为主要载体的中文文稿资料仓库，用于系统地收集、整理与沉淀各类文稿资料，包括但不限于：</p>\n<ul>\n<li>技术笔记与实践总结</li>\n<li>读书笔记与学习心得</li>\n<li>方案设计、调研报告</li>\n<li>随笔、散文与其他原创文字</li>\n</ul>\n<p>本仓库秉持「开放、规范、可追溯」的原则，鼓励社区以 Pull Request 的方式共同维护与扩充内容。</p>\n<blockquote><strong>说明</strong>：当前仓库处于初始化阶段，正文文稿将随贡献逐步填充。本文中的示例目录与占位内容会在实际文稿入库后替换为真实条目。</blockquote>\n<h2 id=\"项目目标\">项目目标</h2>\n<ol>\n<li><strong>知识沉淀</strong>：将分散的文稿集中管理，形成可检索、可复用的知识资产。</li>\n<li><strong>规范统一</strong>：通过统一的格式与命名规范，保证每篇文稿的结构一致、易于阅读。</li>\n<li><strong>开放协作</strong>：任何人都可以通过规范的流程贡献内容、修正错误、补充资料。</li>\n<li><strong>长期可追溯</strong>：借助 Git 版本管理与更新日志，完整记录每篇文稿的演进历史。</li>\n</ol>\n<h2 id=\"内容结构\">内容结构</h2>\n<p>仓库的推荐目录结构如下：</p>\n<pre><code class=\"lang-text\">wengao/\n├── README.md                 # 项目总说明（本文件）\n├── LICENSE                   # 开源许可证\n├── CONTRIBUTING.md           # 贡献指南\n├── CHANGELOG.md              # 更新日志\n├── CODE_OF_CONDUCT.md        # 行为准则\n├── SECURITY.md               # 安全策略\n├── .gitignore                # Git 忽略规则\n├── .gitattributes            # Git 属性配置\n├── docs/                     # 项目文档\n│   ├── 文稿规范.md            # 文稿编写规范\n│   ├── 使用指南.md            # 浏览与使用指南\n│   └── FAQ.md                # 常见问题\n├── .github/                  # GitHub 协作配置\n│   ├── PULL_REQUEST_TEMPLATE.md\n│   └── ISSUE_TEMPLATE/\n│       ├── bug_report.md\n│       ├── feature_request.md\n│       └── config.yml\n└── manuscripts/              # 文稿正文目录\n    └── README.md             # 文稿索引</code></pre>\n<h2 id=\"快速开始\">快速开始</h2>\n<h3 id=\"浏览文稿\">浏览文稿</h3>\n<ol>\n<li>访问仓库主页：<a href=\"https://github.com/zhongyu813/wengao\">https://github.com/zhongyu813/wengao</a></li>\n<li>从 <code>manuscripts/</code> 目录进入，按分类浏览文稿。</li>\n<li>每篇文稿均以 Markdown 编写，可直接在 GitHub 网页端阅读。</li>\n</ol>\n<h3 id=\"本地克隆\">本地克隆</h3>\n<pre><code class=\"lang-bash\">git clone https://github.com/zhongyu813/wengao.git\ncd wengao</code></pre>\n<h3 id=\"查找内容\">查找内容</h3>\n<ul>\n<li>使用 GitHub 顶部的搜索框，输入关键词进行全文检索。</li>\n<li>或使用本地命令：</li>\n</ul>\n<pre><code class=\"lang-bash\"># 在全部 Markdown 文件中搜索关键词\ngrep -rn \"关键词\" --include=\"*.md\" .</code></pre>\n<h2 id=\"文稿规范\">文稿规范</h2>\n<p>所有文稿应遵循统一的编写规范，详见 <a href=\"docs/文稿规范.html\">文稿规范</a>。核心要求摘要如下：</p>\n<ul>\n<li><strong>文件命名</strong>：使用小写字母、数字与连字符，例如 <code>hello-world.md</code>。</li>\n<li><strong>正文结构</strong>：以一级标题开头，包含必要的元信息（标题、作者、日期、分类）。</li>\n<li><strong>编码格式</strong>：统一使用 UTF-8 编码，换行符使用 LF。</li>\n<li><strong>引用来源</strong>：引用外部资料时须注明出处，尊重原作者版权。</li>\n</ul>\n<h2 id=\"如何贡献\">如何贡献</h2>\n<p>欢迎任何形式的贡献：新增文稿、修订错漏、完善文档、改进规范等。</p>\n<p>开始前请先阅读 <a href=\"CONTRIBUTING.html\">贡献指南</a>，大致流程为：</p>\n<ol>\n<li>Fork 本仓库或创建分支。</li>\n<li>按规范新增或修改内容。</li>\n<li>提交 Pull Request，并关联对应的 Issue。</li>\n<li>等待维护者审阅与合并。</li>\n</ol>\n<p>如果你只是发现了错别字或格式问题，也可以直接通过 Issue 反馈。</p>\n<h2 id=\"版本与更新\">版本与更新</h2>\n<p>项目的变更历史记录在 <a href=\"CHANGELOG.html\">CHANGELOG.md</a> 中，遵循 <a href=\"https://semver.org/lang/zh-CN/\">语义化版本</a> 与「保持更新日志」约定。</p>\n<p>重要的里程碑会打上 Git 标签（tag），便于追踪与引用。</p>\n<h2 id=\"行为准则\">行为准则</h2>\n<p>为营造友好、包容的协作环境，所有参与者均须遵守 <a href=\"CODE_OF_CONDUCT.html\">行为准则</a>。</p>\n<h2 id=\"安全策略\">安全策略</h2>\n<p>如发现仓库中存在安全问题（如敏感信息泄露、恶意内容等），请不要公开提交 Issue，具体上报方式见 <a href=\"SECURITY.html\">安全策略</a>。</p>\n<h2 id=\"许可证\">许可证</h2>\n<p>本项目采用 <a href=\"LICENSE\">MIT License</a> 开源。请在贡献或使用内容时遵守许可证条款，并尊重第三方资料的原始版权。</p>\n<h2 id=\"维护者\">维护者</h2>\n<ul>\n<li><strong>zhongyu813</strong> — 项目创建者与主要维护者（<a href=\"https://github.com/zhongyu813\">GitHub</a>）</li>\n</ul>\n<h2 id=\"致谢\">致谢</h2>\n<p>感谢所有为本项目贡献内容、提出建议或反馈问题的朋友。正是你们的参与，让这份文稿集合不断成长。</p>\n<hr>\n<p><p align=\"center\"> <em>让每一份文稿都有归宿，让每一段思考都可被看见。</em> </p></p>\n","guide":"<h1 id=\"使用指南\">使用指南</h1>\n<p>本指南介绍如何浏览、检索与使用本仓库中的文稿。</p>\n<h2 id=\"一-在线浏览\">一、在线浏览</h2>\n<ol>\n<li>打开仓库主页：<https://github.com/zhongyu813/wengao></li>\n<li>进入 <code>manuscripts/</code> 目录，查看文稿索引 <code>README.md</code>。</li>\n<li>点击任意 <code>.md</code> 文件即可在网页端阅读渲染后的内容。</li>\n</ol>\n<h2 id=\"二-克隆到本地\">二、克隆到本地</h2>\n<pre><code class=\"lang-bash\">git clone https://github.com/zhongyu813/wengao.git\ncd wengao</code></pre>\n<h2 id=\"三-本地阅读\">三、本地阅读</h2>\n<p>推荐使用以下任一方式获得较好的 Markdown 阅读体验：</p>\n<ul>\n<li><strong>VS Code</strong>：安装后直接打开 <code>.md</code> 文件，使用预览功能（快捷键 <code>Ctrl+Shift+V</code>）。</li>\n<li><strong>Typora</strong>：所见即所得的 Markdown 编辑器。</li>\n<li><strong>命令行</strong>：使用 <code>cat</code> 或支持语法高亮的工具查看。</li>\n</ul>\n<h2 id=\"四-检索内容\">四、检索内容</h2>\n<pre><code class=\"lang-bash\"># 按关键词搜索全部文稿\ngrep -rn \"关键词\" --include=\"*.md\" manuscripts/\n\n# 列出所有文稿文件\nfind manuscripts -name \"*.md\" -type f</code></pre>\n<p>在 GitHub 网页端，也可使用顶部搜索框，配合 <code>repo:zhongyu813/wengao</code> 进行限定搜索。</p>\n<h2 id=\"五-引用文稿\">五、引用文稿</h2>\n<p>引用本仓库内容时，建议注明：</p>\n<ul>\n<li>文稿标题与作者</li>\n<li>原始链接（指向具体 commit 以保证可追溯）</li>\n<li>引用日期</li>\n</ul>\n<p>示例：</p>\n<blockquote>引自《文稿标题》（zhongyu813/wengao，2026-12-15），链接：https://github.com/zhongyu813/wengao/blob/<commit>/manuscripts/xxx.md</blockquote>\n<h2 id=\"六-获取更新\">六、获取更新</h2>\n<pre><code class=\"lang-bash\">git pull origin main</code></pre>\n<p>建议定期拉取更新，以获取最新文稿。</p>\n","writing":"<h1 id=\"文稿规范\">文稿规范</h1>\n<p>为保证文稿集合的质量与一致性，所有入库文稿应遵循本规范。</p>\n<h2 id=\"一-文件命名\">一、文件命名</h2>\n<ul>\n<li>使用小写英文字母、数字与连字符 <code>-</code>，不使用空格或中文。</li>\n<li>名称应简明反映主题，例如：<code>git-common-commands.md</code>。</li>\n<li>如遇同名，可加前缀分类：<code>tech-git-common-commands.md</code>。</li>\n</ul>\n<h2 id=\"二-元信息区块\">二、元信息区块</h2>\n<p>每篇文稿开头应包含 YAML 格式的元信息：</p>\n<pre><code class=\"lang-yaml\">---\ntitle: 文稿标题\nauthor: 作者名（可选）\ndate: 2026-12-15\ncategory: 技术笔记\ntags:\n  - 标签一\n  - 标签二\n---</code></pre>\n<ul>\n<li><code>title</code>、<code>date</code>、<code>category</code> 为必填项。</li>\n<li><code>date</code> 使用 <code>YYYY-MM-DD</code> 格式。</li>\n</ul>\n<h2 id=\"三-正文结构\">三、正文结构</h2>\n<ol>\n<li>以一个一级标题 <code># 文稿标题</code> 开头。</li>\n<li>合理使用二级、三级标题组织内容，层级不超过四级。</li>\n<li>段落之间空一行，保持阅读节奏。</li>\n<li>代码块须标注语言，例如：</li>\n</ol>\n<p>```<code>markdown </code>`<code>python print(\"hello\") </code>`<code> </code>```</p>\n<h2 id=\"四-格式与编码\">四、格式与编码</h2>\n<ul>\n<li>统一使用 UTF-8 编码。</li>\n<li>换行符使用 LF（见 <code>.gitattributes</code>）。</li>\n<li>中文标点与英文混排时，建议在中西文之间加半角空格。</li>\n</ul>\n<h2 id=\"五-引用与版权\">五、引用与版权</h2>\n<ul>\n<li>引用外部资料必须注明来源（作者、标题、链接）。</li>\n<li>转载内容须确认授权，并在元信息中注明「转载」及原始出处。</li>\n<li>避免使用未授权的受版权保护图片。</li>\n</ul>\n<h2 id=\"六-提交前检查\">六、提交前检查</h2>\n<ul>\n<li>[ ] 文件名符合命名规范</li>\n<li>[ ] 元信息完整</li>\n<li>[ ] 标题层级合理</li>\n<li>[ ] 代码块已标注语言</li>\n<li>[ ] 引用已注明出处</li>\n<li>[ ] 已在 <code>manuscripts/README.md</code> 中登记索引</li>\n</ul>\n","faq":"<h1 id=\"常见问题-FAQ\">常见问题（FAQ）</h1>\n<h2 id=\"这是一个什么项目\">这是一个什么项目？</h2>\n<p>「文稿集合」是一个开放协作的中文文稿资料库，用 Markdown 收集、整理与沉淀各类文稿。详见 <a href=\"../README.html\">README</a>。</p>\n<h2 id=\"我可以自由使用这些文稿吗\">我可以自由使用这些文稿吗？</h2>\n<p>项目整体采用 <a href=\"../LICENSE\">MIT 许可证</a>。但个别转载文稿可能带有第三方版权声明，请以该文稿元信息中的说明为准，并尊重原始作者的权益。</p>\n<h2 id=\"如何贡献内容\">如何贡献内容？</h2>\n<p>请阅读 <a href=\"../CONTRIBUTING.html\">贡献指南</a> 与 <a href=\"文稿规范.html\">文稿规范</a>，通过 Pull Request 提交。</p>\n<h2 id=\"发现错别字或错误怎么办\">发现错别字或错误怎么办？</h2>\n<p>你可以直接发起 Issue 反馈，或按贡献流程提交修订的 Pull Request。我们欢迎任何纠错。</p>\n<h2 id=\"文稿如何分类\">文稿如何分类？</h2>\n<p>目前通过 <code>manuscripts/</code> 下的子目录及元信息中的 <code>category</code> 字段进行分类。具体分类方案会随内容增长在 <a href=\"文稿规范.html\">文稿规范</a> 中更新。</p>\n<h2 id=\"我提交的内容会被如何记录\">我提交的内容会被如何记录？</h2>\n<p>所有贡献都会保留在 Git 历史中，重要变更记录在 <a href=\"../CHANGELOG.html\">CHANGELOG</a>，贡献者会在项目致谢中被提及。</p>\n<h2 id=\"有问题如何联系维护者\">有问题如何联系维护者？</h2>\n<ul>\n<li>一般问题：通过 GitHub Issue 提出。</li>\n<li>安全问题：不要公开提交，参见 <a href=\"../SECURITY.html\">安全策略</a>。</li>\n<li>行为准则相关：参见 <a href=\"../CODE_OF_CONDUCT.html\">行为准则</a> 中的联系渠道。</li>\n</ul>\n","manuscripts":"<h1 id=\"文稿索引\">文稿索引</h1>\n<p>本目录存放项目收录的所有文稿正文。当前为初始化阶段，索引将随文稿入库逐步完善。</p>\n<h2 id=\"目录结构\">目录结构</h2>\n<p>建议按分类建立子目录，例如：</p>\n<pre><code class=\"lang-text\">manuscripts/\n├── README.md          # 本索引文件\n├── 技术笔记/\n├── 读书笔记/\n├── 调研报告/\n└── 随笔/</code></pre>\n<h2 id=\"文稿列表\">文稿列表</h2>\n<blockquote>暂无文稿。新增文稿后，请按下方表格格式登记。</blockquote>\n<p>| 标题 | 分类 | 作者 | 日期 | 文件 | | --- | --- | --- | --- | --- | | — | — | — | — | — |</p>\n<h2 id=\"登记说明\">登记说明</h2>\n<p>新增文稿时，请在表格中添加一行，字段说明：</p>\n<ul>\n<li><strong>标题</strong>：文稿一级标题</li>\n<li><strong>分类</strong>：与元信息中 <code>category</code> 一致</li>\n<li><strong>作者</strong>：元信息中的 <code>author</code>（可留空）</li>\n<li><strong>日期</strong>：<code>YYYY-MM-DD</code></li>\n<li><strong>文件</strong>：指向文稿文件的相对链接</li>\n</ul>\n<p>详细规范见 <a href=\"../docs/文稿规范.html\">文稿规范</a>。</p>\n","contributing":"<h1 id=\"贡献指南\">贡献指南</h1>\n<p>感谢你有兴趣为「文稿集合」贡献力量！本文件说明如何参与项目、提交内容以及我们期望的协作方式。</p>\n<h2 id=\"目录\">目录</h2>\n<ul>\n<li><a href=\"#开始前\">开始前</a></li>\n<li><a href=\"#贡献方式\">贡献方式</a></li>\n<li><a href=\"#提交文稿\">提交文稿</a></li>\n<li><a href=\"#提交流程\">提交流程</a></li>\n<li><a href=\"#commit-规范\">Commit 规范</a></li>\n<li><a href=\"#pull-request-规范\">Pull Request 规范</a></li>\n<li><a href=\"#审阅与合并\">审阅与合并</a></li>\n</ul>\n<h2 id=\"开始前\">开始前</h2>\n<ul>\n<li>阅读 <a href=\"README.html\">README.md</a> 了解项目定位。</li>\n<li>阅读 <a href=\"docs/文稿规范.html\">文稿规范</a> 了解内容格式要求。</li>\n<li>阅读 <a href=\"CODE_OF_CONDUCT.html\">行为准则</a>，参与即表示你同意遵守它。</li>\n<li>对于较大改动，建议先开一个 Issue 讨论，避免重复劳动。</li>\n</ul>\n<h2 id=\"贡献方式\">贡献方式</h2>\n<p>我们欢迎以下任意形式的贡献：</p>\n<p>| 类型 | 说明 | 建议先开 Issue | | --- | --- | --- | | 新增文稿 | 提交一篇符合规范的新文稿 | 视规模而定 | | 修订内容 | 修正错别字、事实错误、失效链接 | 否 | | 完善文档 | 改进 README、规范文档、FAQ | 否 | | 功能改进 | 增加脚本、工具、自动化流程 | 是 | | 反馈问题 | 报告错误或提出建议 | 是 |</p>\n<h2 id=\"提交文稿\">提交文稿</h2>\n<ol>\n<li>在 <code>manuscripts/</code> 下按分类新建 Markdown 文件，命名遵循小写字母与连字符规则。</li>\n<li>文稿开头包含元信息区块，示例：</li>\n</ol>\n<p>```markdown</p>\n<hr>\n<p>title: 文稿标题 author: 作者名 date: 2026-12-15 category: 技术笔记</p>\n<hr>\n<p># 文稿标题</p>\n<p>正文内容…… ```</p>\n<ol>\n<li>确认文稿无版权争议；引用他人内容须注明出处。</li>\n<li>更新 <code>manuscripts/README.md</code> 中的文稿索引，加入新条目。</li>\n</ol>\n<h2 id=\"提交流程\">提交流程</h2>\n<pre><code class=\"lang-bash\"># 1. Fork 仓库后，克隆你的 Fork\ngit clone https://github.com/&lt;你的用户名&gt;/wengao.git\ncd wengao\n\n# 2. 创建功能分支\ngit checkout -b feat/add-my-article\n\n# 3. 修改内容并提交\ngit add .\ngit commit -m \"docs: 新增《文稿标题》\"\n\n# 4. 推送到你的 Fork\ngit push origin feat/add-my-article</code></pre>\n<p>随后在 GitHub 上发起 Pull Request，目标分支为 <code>main</code>。</p>\n<h2 id=\"Commit-规范\">Commit 规范</h2>\n<p>推荐采用约定式提交（Conventional Commits）风格：</p>\n<ul>\n<li><code>docs:</code> — 文档或文稿内容的变更</li>\n<li><code>fix:</code> — 修正错误</li>\n<li><code>feat:</code> — 新增功能或结构</li>\n<li><code>chore:</code> — 杂项维护（配置、依赖等）</li>\n</ul>\n<p>示例：<code>docs: 修正使用指南中的错别字</code></p>\n<h2 id=\"Pull-Request-规范\">Pull Request 规范</h2>\n<ul>\n<li>标题简明扼要，说明改动内容。</li>\n<li>描述中说明「改了什么」与「为什么改」，并关联相关 Issue（如 <code>Closes #12</code>）。</li>\n<li>一次 PR 尽量聚焦单一主题，便于审阅。</li>\n<li>确保提交前已本地检查格式与链接有效性。</li>\n</ul>\n<h2 id=\"审阅与合并\">审阅与合并</h2>\n<ul>\n<li>维护者会在收到 PR 后进行审阅，可能提出修改意见，请及时响应。</li>\n<li>合并方式通常采用 Squash Merge，以保持主分支历史清晰。</li>\n<li>你的贡献将被记录在 <a href=\"CHANGELOG.html\">CHANGELOG.md</a> 与项目致谢中。</li>\n</ul>\n<p>再次感谢你的参与！</p>\n","changelog":"<h1 id=\"更新日志\">更新日志</h1>\n<p>本文件记录项目的所有重要变更。格式参考 <a href=\"https://keepachangelog.com/zh-CN/1.1.0/\">Keep a Changelog</a>，版本号遵循 <a href=\"https://semver.org/lang/zh-CN/\">语义化版本</a>。</p>\n<h2 id=\"未发布\">[未发布]</h2>\n<h3 id=\"新增\">新增</h3>\n<ul>\n<li>初始化项目说明体系（README、贡献指南、行为准则、安全策略、许可证）。</li>\n</ul>\n<h2 id=\"0-1-0-2026-12-15\">[0.1.0] - 2026-12-15</h2>\n<h3 id=\"新增\">新增</h3>\n<ul>\n<li>创建仓库 <code>zhongyu813/wengao</code>，定位为中文文稿集合资料库。</li>\n<li>建立基础文档结构：项目说明、文稿规范、使用指南、FAQ。</li>\n<li>添加 GitHub 协作模板：Issue 模板、Pull Request 模板。</li>\n<li>采用 MIT 许可证开源。</li>\n</ul>\n<p>[未发布]: https://github.com/zhongyu813/wengao/compare/v0.1.0...HEAD [0.1.0]: https://github.com/zhongyu813/wengao/releases/tag/v0.1.0</p>\n","conduct":"<h1 id=\"贡献者行为准则\">贡献者行为准则</h1>\n<h2 id=\"我们的承诺\">我们的承诺</h2>\n<p>为了营造一个开放、友善的环境，我们作为贡献者和维护者承诺：无论年龄、体型、残障状况、族裔、性别认同与表达、经验水平、国籍、外貌、种族、宗教或性取向如何，参与本项目和社区对每个人都不受骚扰。</p>\n<h2 id=\"我们的标准\">我们的标准</h2>\n<p>有助于创造积极环境的行为包括：</p>\n<ul>\n<li>使用友善、包容的语言</li>\n<li>尊重不同的观点和经验</li>\n<li>优雅地接受建设性批评</li>\n<li>关注对社区最有利的事情</li>\n<li>对其他社区成员表示同理心</li>\n</ul>\n<p>不可接受的行为包括：</p>\n<ul>\n<li>使用性化语言或图像，以及任何形式的性关注或挑逗</li>\n<li>挑衅、侮辱、贬损性评论，以及人身或政治攻击</li>\n<li>公开或私下的骚扰</li>\n<li>未经明确许可发布他人的隐私信息（如地址、联系方式）</li>\n<li>其他在专业环境中可被合理认定为不适当的行为</li>\n</ul>\n<h2 id=\"执行责任\">执行责任</h2>\n<p>项目维护者负责澄清可接受行为的标准，并对任何不可接受的行为采取适当、公平的纠正措施。维护者有权删除、编辑或拒绝与本行为准则不符的评论、提交、代码、Wiki 编辑、Issue 及其他贡献。</p>\n<h2 id=\"适用范围\">适用范围</h2>\n<p>本行为准则适用于项目空间内以及个人在公共场合代表项目或社区的场合。代表项目的情形包括使用官方邮箱、通过官方社交媒体账号发帖、在指定活动中作为指定代表等。</p>\n<h2 id=\"执行\">执行</h2>\n<p>如遭遇或目睹不可接受的行为，请通过 GitHub 私密渠道联系项目维护者（见 <a href=\"SECURITY.html\">安全策略</a> 中的联系方式）。所有投诉都将被及时、公正地审阅和调查，并作出必要的回应。维护者有义务对举报者的身份保密。</p>\n<h2 id=\"归属\">归属</h2>\n<p>本行为准则改编自 <a href=\"https://www.contributor-covenant.org/\">Contributor Covenant</a> 2.1 版，原文见 https://www.contributor-covenant.org/version/2/1/code_of_conduct.html 。</p>\n","security":"<h1 id=\"安全策略\">安全策略</h1>\n<h2 id=\"支持的版本\">支持的版本</h2>\n<p>本项目目前处于初始阶段，以下版本会接受安全相关的反馈与修复：</p>\n<p>| 版本 | 是否支持 | | --- | --- | | 0.1.x | ✅ 支持 | | < 0.1 | ❌ 不支持 |</p>\n<h2 id=\"报告安全问题\">报告安全问题</h2>\n<p>如果你发现仓库中存在安全隐患，例如：</p>\n<ul>\n<li>敏感信息（密钥、令牌、密码等）被意外提交</li>\n<li>恶意代码或有害内容</li>\n<li>其他可能对用户或社区造成危害的问题</li>\n</ul>\n<p>请<strong>不要</strong>通过公开的 Issue 报告。请通过以下私密方式联系维护者：</p>\n<ul>\n<li>在 GitHub 上给维护者 <a href=\"https://github.com/zhongyu813\">@zhongyu813</a> 发送私信，或</li>\n<li>使用 GitHub 仓库的「Security」→「Report a vulnerability」功能（如已启用）。</li>\n</ul>\n<h2 id=\"报告应包含的内容\">报告应包含的内容</h2>\n<p>为提高处理效率，请尽量提供：</p>\n<ol>\n<li>问题的描述与影响范围</li>\n<li>涉及的文件或路径</li>\n<li>复现步骤（如适用）</li>\n<li>你的初步建议（可选）</li>\n</ol>\n<h2 id=\"响应流程\">响应流程</h2>\n<ol>\n<li>维护者将在收到报告后尽快确认并评估。</li>\n<li>必要时创建私有分支进行修复，修复完成后再公开发布。</li>\n<li>相关问题会在 <a href=\"CHANGELOG.html\">CHANGELOG.md</a> 中记录（隐去敏感细节）。</li>\n</ol>\n<p>感谢你帮助保持项目与社区的安全。</p>\n"};
+const contentEl = document.getElementById('content');
+const crumbEl = document.getElementById('crumb');
+function render(id) {
+  const page = PAGES.find(p => p.id === id) || PAGES[0];
+  contentEl.innerHTML = CONTENT[page.id] || '';
+  crumbEl.textContent = page.title;
+  document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.page === page.id));
+  document.title = page.title + ' · 文稿集合';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  history.replaceState(null, '', '#' + page.id);
+  closeSidebar();
+}
+document.querySelectorAll('.nav-item').forEach(b => b.addEventListener('click', () => render(b.dataset.page)));
+const sidebar = document.getElementById('sidebar');
+const overlay = document.getElementById('overlay');
+function openSidebar(){ sidebar.classList.add('open'); overlay.classList.add('show'); }
+function closeSidebar(){ sidebar.classList.remove('open'); overlay.classList.remove('show'); }
+document.getElementById('menuBtn').addEventListener('click', openSidebar);
+overlay.addEventListener('click', closeSidebar);
+const hash = location.hash.slice(1);
+render(PAGES.some(p => p.id === hash) ? hash : 'index');
+</script>
+</body>
+</html>
