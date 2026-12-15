@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 贡献指南
+    url: https://github.com/zhongyu813/wengao/blob/main/CONTRIBUTING.md
+    about: 阅读如何参与项目与提交内容
+  - name: 安全问题上报
+    url: https://github.com/zhongyu813/wengao/blob/main/SECURITY.md
+    about: 请不要公开报告安全问题，此处查看私密上报方式

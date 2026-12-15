@@ -1,0 +1,16 @@
+# 统一换行符为 LF
+* text=auto eol=lf
+
+# 明确声明文本文件
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+*.json text
+
+# 二进制文件按原样处理
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
